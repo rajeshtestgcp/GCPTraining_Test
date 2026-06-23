@@ -1,0 +1,4 @@
+defaultProject: qwiklabs-gcp-03-2265863edaee
+defaultDataset: dataform
+defaultAssertionDataset: dataform_assertions
+dataformCoreVersion: 3.0.52
